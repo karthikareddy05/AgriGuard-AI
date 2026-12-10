@@ -1,0 +1,7 @@
+venv/
+frontend/node_modules/
+frontend-backup/
+frontend.zip
+__pycache__/
+*.pyc
+.env
