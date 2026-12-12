@@ -1,6 +1,13 @@
-import { useRef, useState } from "react";
-import "./App.css";
-import ScrollReveal from "./components/ScrollReveal.jsx";
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './App.jsx';
+import './index.css';
+
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);
 
 const storySections = [
   { number: "01", lines: ["Scan a leaf.", "Know instantly."], subcopy: "Upload a photo and get an instant diagnosis — no lab required." },
