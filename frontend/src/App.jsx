@@ -58,7 +58,7 @@ function App() {
     try {
       // First request: disease prediction and severity estimate.
       const predictionResponse = await fetch(
-        "http://127.0.0.1:8001/predict",
+        "https://plant-disease-8806.onrender.com/predict",
         {
           method: "POST",
           body: formData
